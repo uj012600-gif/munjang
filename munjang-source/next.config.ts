@@ -1,14 +1,6 @@
+
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  webpack: (config) => {
-    config.resolve.extensions = [
-      ...(config.resolve.extensions || []),
-      ".wasm",
-    ];
-
-    return config;
-  },
-};
+const nextConfig: NextConfig = {};
 
 export default nextConfig;
